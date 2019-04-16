@@ -1,5 +1,8 @@
 Welcome to the football_manager_2 wiki!
 
+I have used this as a project to learn and improve my python skills it started in 2017 as a 107 line program
+Today is it is nearer 4286 lines.
+
 This is in a Beta state at the moment, but i wanted to upload what i had.
 
 This has been written for Python 3.7 **(**and will currently only work in****) mainly so i could make use of the breakpoints feature.
